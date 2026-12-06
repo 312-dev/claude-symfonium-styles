@@ -1,0 +1,5 @@
+{
+  "name": "claude-symfonium-styles",
+  "owner": { "name": "312-dev" },
+  "plugins": [{ "name": "symfonium-styles", "source": "./" }]
+}

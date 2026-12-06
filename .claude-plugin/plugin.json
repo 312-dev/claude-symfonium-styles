@@ -1,0 +1,7 @@
+{
+  "name": "symfonium-styles",
+  "version": "0.1.0",
+  "description": "A skill for skinning the Symfonium Android music player: every field of its application style, now playing style, color theme, icon pack and smart playlist formats.",
+  "license": "MIT",
+  "homepage": "https://github.com/312-dev/claude-symfonium-styles"
+}
